@@ -2,7 +2,7 @@
 
 > Applied scientist with an M.S. in Meteorology from Iowa State University.
 
-I have more than four years of experience in atmospheric science, agricultural research and geospatial data engineering. My work combines field observations, remote sensing and numerical modeling. I also develop software to automate analysis and make complex environmental data easier to interpret.
+I’m an applied scientist with an M.S. in Meteorology and more than four years of combined industry and academic research experience in atmospheric science, agriculture, and geospatial data engineering. My work spans field instrumentation, remote sensing, numerical modeling, and data science.
 
 - Based in Waukee, Iowa
 - dylanddermott@gmail.com
