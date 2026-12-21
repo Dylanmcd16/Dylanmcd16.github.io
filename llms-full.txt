@@ -1,66 +1,105 @@
-# Dylan McDermott - Detailed Professional Profile
+# Dylan McDermott
 
-## Overview
+> Applied scientist with an M.S. in Meteorology and more than four years of combined industry and academic research experience.
 
-Dylan McDermott is a meteorologist and geospatial data professional based in West Des Moines, Iowa. He builds weather-data systems, geospatial workflows, and research tools across catastrophe analysis, remote sensing, and field sensing.
+I build field instruments, data pipelines and scientific software. At Corteva, I cut crop data processing from an hour to five minutes per field walk. At PLRB, my automation saves about two hours a day on storm reporting. I also published a 3D radar app for Meta Quest.
 
-## Current Role: PLRB - Meteorologist
+- Based in Waukee, Iowa
+- dylanddermott@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/dylan-mcdermott-193b18174/)
 
-Dylan is a Meteorologist at Property & Liability Resource Bureau (PLRB), beginning in January 2025. He designs, builds, and maintains ArcGIS-based geospatial products for weather-event verification, catastrophe analytics, and insurance-facing decision support.
+## Property & Liability Resource Bureau · Meteorologist · Jan 2025 – Present
 
-He builds Python and ArcPy workflows to retrieve data from NOAA and other providers, validate storm reports, standardize hazard classifications, spatially enrich records, and generate maps and synchronized shapefile, DBF, CSV, and text exports. The workflows reconcile late reports, check IDs and timestamps, remove duplicates, fill missing city and ZIP attributes, and verify downloads before producing dependent products. Companion workflows publish to ArcGIS Server and notify the team. He applies FAIR-aligned stewardship by documenting dataset fields and sources, organizing shared data and tools, managing access permissions, and maintaining records through PLRB's internal admin website. His acquisition and processing scripts use shared column names and feed an AWS-hosted ArcGIS Server, making consistent datasets reusable through PLRB APIs and applications. He uses AI-assisted development for analysis tools and processing automation, and works with IT on weather-system improvements under PLRB's security upgrade plan.
+I maintain production weather data pipelines and build mapping tools for insurance investigators.
 
-He builds claims-facing ArcGIS Experience Builder applications, custom widgets, and REST API integrations for hail, wind, hurricane, current-weather, and location-specific analysis. He combines radar, satellite, model, and observational data for severe weather, precipitation, smoke, evacuation, earthquake, and outage products. A Python and ArcPy workflow turns National Hurricane Center GIS archives into validated tropical-cyclone track maps with automated layouts and storm metadata.
+### Automating the daily storm report
 
-Dylan evaluates data quality, source limitations, bias, provenance, and uncertainty, distinguishing direct observations from modeled and remotely sensed estimates. He also conducted an exploratory machine-learning study to estimate convective wind gusts from meteorological observations and engineered predictors. His work contributed to PLRB's 2025 Esri Special Achievement in GIS Award.
+My Python and ArcPy pipelines process hundreds to thousands of records, files and map features each day. They bring together radar, forecasts, warnings and observations from several sources. I automated map production, data exports, ArcGIS updates and email preparation. Analysts review the weather patterns, assign event numbers and make final edits before sending the report.
 
-## Corteva Agriscience - Research Associate
+### Investigating a property’s weather history
 
-At Corteva Agriscience from June 2024 to January 2025 on a contract basis, Dylan built and operated field-sensing systems and independently developed Python and ArcPy workflows for data ingestion, quality control, spatial assignment to field and plot boundaries, analysis, visualization, and research delivery.
+I integrated PLRB’s REST API into an ArcGIS Experience Builder app so investigators can look up hail history by street address. Custom date filters and synchronized maps let them compare radar estimates, warnings and reports from the ground. For the Hail & Wind History Report, I helped define the search distances and hail size thresholds. The report separates what radar estimated at the property from what people observed nearby.
 
-He co-developed the Smartstick, a wheeled platform with infrared thermometer (IRT) and photosynthetically active radiation (PAR) sensors for georeferenced canopy temperature and light measurements, and built a workflow linking GPS records to plot-level summaries at seven research sites, including Johnston, Dallas Center, Lubbock, and Viluco. He compared selected measurements with drone imagery and LiDAR for crop-stress research. Others handled the enclosure's internal logging and cloud transfer. He built the processing proof of concept in approximately one week using Python, ArcPy, and AI-assisted coding, reducing processing from about one hour to five minutes per collection. He trained teammates and refined the code from their feedback. The team continued using the pipeline to process and analyze data after he left. He led coordination with teams in California, Puerto Rico, Texas, and Chile, reviewing sensor setups and measurement data and guiding changes to standardize collection methods across sites.
+### Checking forecasts against observations
 
-He compared field measurements with drone imagery, LiDAR-derived canopy structure, and treatment data to review spatial patterns and support interpretation of experimental results.
+Before adding a dataset to a map, I check what it measures, how often it updates and how much area each value represents. For example, I compared HRRR-Smoke forecasts with fine particle measurements from surface monitors. A model grid cell covers an area, while a monitor samples air at one point. That difference matters when interpreting conditions at a property.
 
-Other work included co-designing the Gold Standard automated weather station and antenna-based relay; building, operating, monitoring daily, and troubleshooting a 16-chamber automated nitrous oxide flux experiment, and analyzing its measurements with his research team and data scientists; and supporting more than 200 infrared radiometers deployed across the Americas.
+### Testing hail and wind models
 
-## Master's Thesis - Iowa State University
+I build training datasets for experimental models of hail size and wind gusts. I match radar scans with hail reports and weather station observations, then measure bias and root mean square error. In the wind study, a storm could produce sharply different gusts between stations. Sparse observations made it difficult to verify the strongest local winds, even when the model captured the broader pattern.
 
-Dylan earned an M.S. in Meteorology from Iowa State University in 2024. His thesis, "Impacts of US Deforestation on Rainfall from Mesoscale Convective Systems," examined how historical U.S. land-use change affected Midwest rainfall, surface fluxes, moisture transport, and mesoscale convective systems.
+### Mapping tropical cyclones from archived tracks
 
-The research used WRF with Noah-MP at 50 km to compare present-day and 1850 vegetation during the 1993 and 2008 Midwest flood periods. He also prepared 3- and 15-km land-surface datasets for future simulations. He translated CESM/LUMIP land-surface data to model grids and analyzed ERA5, CESM, WRF, GOES, MODIS, MRMS, radar, and observed precipitation with Python, xarray, MATLAB, NumPy, and NetCDF.
+I wrote a Python and ArcPy tool that reads National Hurricane Center archives and creates print-ready maps for a selected storm. The tool checks the source files, fits the map to the storm track, updates the ArcGIS Pro layout and exports portrait and landscape versions at 300 dpi.
 
-## Undergraduate Research - Iowa State University
+### Esri Special Achievement in GIS (SAG) Award
 
-As an undergraduate research assistant in 2021, Dylan conducted boundary-layer meteorology research with Dr. Ian Williams, identifying cases, analyzing observational and gridded atmospheric datasets, and producing the geospatial visualizations used to interpret physical mechanisms. His separate senior thesis examined extreme convective wind magnitude and duration in Iowa.
+Esri recognized PLRB in 2025 for its use of GIS. I contributed to the team’s catastrophe data automation and built interactive maps for insurance investigators.
 
-## Personal Project: VR/3D Radar Viewer
+## Corteva Agriscience · Field Sensing Research Associate (Contract) · Jun 2024 – Jan 2025
 
-Doppler Atlas is Dylan’s independent weather visualization project for exploring radar in 3D and virtual reality, built with Unity and OpenXR. Website: https://doppleratlas.app/
+I worked with engineers and agronomists to standardize sensor setups and compare crop measurements with drone imagery and LiDAR.
 
-## Personal Project: AI Weather Intelligence Platform
+### Measuring crop conditions with SmartStick
 
-An independent project connecting AI with weather data and scientific analysis tools. Built with Python, FastAPI, React, and the OpenAI API.
+I worked with engineers and agronomists to develop SmartStick, a wheeled platform we pushed between crop rows. Infrared sensors measured canopy temperature, while light sensors measured the radiation available for photosynthesis at different canopy heights. I calibrated sensors and tested mounting angles in the field. The data logger paired temperature and light readings with timestamps and Trimble GPS coordinates.
+
+### From a field walk to a plot map in five minutes
+
+I built a Python and ArcPy pipeline that filters GPS errors and sensor outliers, then matches each reading to its plot, treatment and genotype. I excluded a two-foot strip inside each plot boundary to reduce the chance of mixing neighboring treatments. I built the first working version in about a week, trained colleagues to run it and refined it based on their feedback. The team continued using it after my contract ended.
+
+### Automating soil-gas sampling across 16 chambers
+
+I designed and built the control and power board for our team’s 16-chamber soil-gas sampler. I modified the data logger code to sequence the valves and used short test cycles to check timing and airflow. The system sampled nitrous oxide every 15 minutes for four months. I monitored it daily, troubleshot equipment faults and worked with researchers and data scientists to review measurement quality.
+
+### Comparing instruments at one weather station
+
+How much do instruments disagree when they measure the same weather? I co-designed and built a reference station with nine rain gauges, four anemometers and several temperature sensors to find out. I set up radio telemetry so the station could send readings to the research building. I maintained the instruments and helped make the observations available online for side-by-side comparison.
+
+### Keeping track of 200+ infrared radiometers
+
+I helped build, maintain and ship more than 200 infrared radiometers for canopy temperature research across the Midwest, California, Texas and South America. I built dashboards and alerts so the team could spot instruments that needed attention. Each unit’s serial number connected its location and data status with its calibration, shipping and repair history.
+
+## Iowa State University · Graduate Research Assistant · May 2022 – May 2024
+
+I ran weather simulations on a Linux computing cluster and checked the results against NOAA rain gauges.
+
+I ran paired simulations of the 1993 and 2008 Midwest floods to see how changing the vegetation in the model would affect rainfall. Across the two cases, the model produced 13–15% less regional rainfall with 1850 vegetation than with present-day vegetation. The baseline runs underestimated rainfall in both floods.
+
+## Iowa State University · Undergraduate Research Assistant · May – Aug 2021
+
+I analyzed atmospheric LiDAR data with Dr. Ian Williams to study turbulence in the lower atmosphere.
+
+I used atmospheric LiDAR to study how rising and sinking air helps form parallel bands of clouds known as cloud streets. I selected cases and plotted vertical air motion so the next graduate researcher could continue the analysis.
+
+## Independent projects
+
+### Doppler Atlas
+
+I built and published Doppler Atlas for Meta Quest. It lets you step around a storm, inspect radar values at different heights and draw a vertical cross section through the strongest echoes. I used C#, Unity and OpenXR to visualize live and archived NEXRAD data in virtual and mixed reality.
+
+### AI Weather Intelligence Platform
+
+I built a web app that answers weather questions with maps and reports linked to source data. I track retrieval failures in SQL and replay historical weather cases to check the answers. The app uses the OpenAI API, React, TypeScript, FastAPI and Supabase. I use pytest, Playwright, Docker and GitHub Actions for testing and build checks.
 
 ## Education
 
-- M.S. in Meteorology, Iowa State University, 2024. Thesis: Impacts of US Deforestation on Rainfall from Mesoscale Convective Systems.
-- B.S. in Meteorology, Iowa State University, 2022. Senior thesis: Extreme Convective Wind Magnitude and Duration in Iowa.
+- M.S. in Meteorology — Iowa State University (2024). Thesis · Impacts of US Deforestation on Rainfall from Mesoscale Convective Systems
+- B.S. in Meteorology — Iowa State University (2022). Senior thesis · Extreme Convective Wind Magnitude and Duration in Iowa
 
-## Awards
+## Recognition
 
-- Esri Special Achievement in GIS (SAG) Award, 2025, for PLRB catastrophe analytics and ArcGIS applications recognized for innovative use of GIS technology.
-- AWS 10,000 AIdeas Competition Semi-Finalist, for the AI Weather Intelligence Platform.
+- Esri Special Achievement in GIS (SAG) Award (2025). I contributed the data processing and interactive maps that helped PLRB’s Weather & Catastrophe team earn this award.
+- AWS 10,000 AIdeas (2026). AWS selected my AI Weather Intelligence Platform as one of 1,000 projects to advance to the build stage in February 2026.
 
-## Core Capabilities
+## Skills
 
-- Meteorology & Weather Analysis: Analyze radar, satellite, and model data for severe-weather verification and claims investigations. Evaluate datasets for bias, resolution, provenance, and appropriate interpretation. Tools and methods: NEXRAD / MRMS, GOES, ERA5, Observations & model guidance.
-- Numerical Modeling & Scientific Computing: Design WRF and Noah-MP experiments, translate CESM/LUMIP land-use inputs to model grids, and analyze rainfall, surface fluxes, and moisture transport. Tools and methods: WRF / Noah-MP, CESM / LUMIP, Python, MATLAB / NetCDF.
-- Python Pipelines & Data Stewardship: Acquire, standardize, and validate environmental data. Reconcile late reports and detect duplicates, missing timestamps, invalid identifiers, and failed downloads in daily production workflows. Tools and methods: Python, ArcPy, REST APIs, AWS / Linux.
-- Geospatial Processing & Web GIS: Build spatial workflows with GPS filtering, inward plot buffers, spatial joins, and raster/vector processing. Develop claims-facing maps with custom filters and synchronized layers. Tools and methods: ArcGIS Pro & Enterprise, ArcPy, Experience Builder, Spatial ETL.
-- Field Instrumentation & Agricultural Research: Co-develop GPS-linked sensing platforms, automated soil-gas systems, and reference weather stations. Compare canopy measurements with drone imagery, LiDAR, and crop-stress response. Tools and methods: Trimble GPS, IRT and PAR sensors, Drone imagery / LiDAR, Sensor calibration.
-- Applied AI & Scientific Tooling: Build scientific agents with LLM orchestration, multi-step tool calling, structured outputs, and provenance controls. Implement agent evaluation with regression tests, scientific replay, and evidence-grounded answer review. Tools and methods: OpenAI API, Python / FastAPI, React, Supabase.
-- Additional research tools: R, MATLAB, C++, FORTRAN, NumPy, OpenCV, Jupyter, Git/GitHub, JavaScript, and GR2Analyst; exploratory machine learning and AI-assisted analysis.
+- Data engineering · Python, SQL, PostgreSQL, REST APIs, AWS
+- GIS and remote sensing · ArcGIS Pro & Enterprise, ArcPy, GeoPandas, Rasterio
+- Instrumentation and automation · GPS, Data loggers, Radio telemetry, Infrared sensors
+- Scientific computing · Linux HPC, WRF, Python, xarray, NetCDF, MATLAB
+- Applied AI and machine learning · OpenAI API, FastAPI, Supabase, pytest, GitHub Actions
+- Software and visualization · React, TypeScript, C#, Unity, OpenXR, Playwright
 
 ## Primary URLs
 
@@ -69,7 +108,7 @@ An independent project connecting AI with weather data and scientific analysis t
 - PLRB case study: https://dylanmcd16.github.io/work/plrb-weather-systems/
 - Corteva case study: https://dylanmcd16.github.io/work/corteva-field-sensing/
 - Master's thesis case study: https://dylanmcd16.github.io/work/land-use-convective-weather/
-- VR/3D Radar Viewer: https://dylanmcd16.github.io/work/doppler-atlas/
+- Doppler Atlas: https://dylanmcd16.github.io/work/doppler-atlas/
 - Thesis PDF: https://dylanmcd16.github.io/McDermott_iastate_0097M_21473.pdf
 - Resume PDF: https://dylanmcd16.github.io/resume.pdf
 - LinkedIn: https://www.linkedin.com/in/dylan-mcdermott-193b18174/
