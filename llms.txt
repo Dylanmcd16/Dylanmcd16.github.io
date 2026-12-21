@@ -1,8 +1,8 @@
 # Dylan McDermott
 
-> Applied scientist with an M.S. in Meteorology and more than four years of combined industry and academic research experience.
+> Applied scientist with an M.S. in Meteorology from Iowa State University.
 
-I build field instruments, data pipelines and scientific software. At Corteva, I cut crop data processing from an hour to five minutes per field walk. At PLRB, my automation saves about two hours a day on storm reporting. I also published a 3D radar app for Meta Quest.
+I have more than four years of experience in atmospheric science, agricultural research and geospatial data engineering. My work combines field observations, remote sensing and numerical modeling. I also develop software to automate analysis and make complex environmental data easier to interpret.
 
 - Based in Waukee, Iowa
 - dylanddermott@gmail.com
@@ -14,7 +14,7 @@ I build field instruments, data pipelines and scientific software. At Corteva, I
 - [Crop sensing and field automation](https://dylanmcd16.github.io/work/corteva-field-sensing/) I built a Python pipeline that cut processing time per field walk from about an hour to five minutes.
 - [How land cover affects Midwest rainfall](https://dylanmcd16.github.io/work/land-use-convective-weather/) I tested how historical vegetation changed moisture transport and rainfall in simulations of two major Midwest floods.
 - [Doppler Atlas — 3D Weather Visualization](https://dylanmcd16.github.io/work/doppler-atlas/) I published a Meta Quest app that lets you rotate a storm in 3D, inspect radar values and draw a vertical slice through the storm.
-- [AI Weather Intelligence Platform](https://dylanmcd16.github.io/#weather-ai) I built a web app that answers weather questions with maps and reports linked to source data. I track retrieval failures in SQL and replay historical weather cases to check the answers.
+- [AI Weather Intelligence Platform](https://dylanmcd16.github.io/#weather-ai) I built a web app that answers weather questions with maps and reports linked to source data.
 
 ## Recognition
 
