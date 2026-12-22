@@ -10,15 +10,15 @@ I’m an applied scientist with an M.S. in Meteorology and more than four years 
 
 ## Property & Liability Resource Bureau · Meteorologist · Jan 2025 – Present
 
-I maintain production weather data pipelines and build mapping tools for insurance investigators.
+I investigate weather and power outages for insurance claims. I also maintain the Python pipelines and ArcGIS services that deliver daily storm reports, maps and property histories to claims teams.
 
 ### Automating the daily storm report
 
-My Python and ArcPy pipelines process hundreds to thousands of records, files and map features each day. They bring together radar, forecasts, warnings and observations from several sources. I automated map production, data exports, ArcGIS updates and email preparation. Analysts review the weather patterns, assign event numbers and make final edits before sending the report.
+My Python and ArcPy pipelines process hundreds to thousands of records, files and map features each day. They bring together radar, forecasts, warnings and observations from several sources. I monitor incoming storm reports, investigate gaps and check that corrections reach our maps, exports and archives. I automated map production, data exports, ArcGIS updates and email preparation, saving our team about two hours a day.
 
 ### Investigating a property’s weather history
 
-I integrated PLRB’s REST API into an ArcGIS Experience Builder app so investigators can look up hail history by street address. Custom date filters and synchronized maps let them compare radar estimates, warnings and reports from the ground. For the Hail & Wind History Report, I helped define the search distances and hail size thresholds. The report separates what radar estimated at the property from what people observed nearby.
+I answer questions from insurance professionals about hail, wind and power outages at specific addresses. I compare archived records, check how far each observation was from the property and explain what the available evidence can establish. I built three ArcGIS apps for researching hail, wind and current weather. I integrated PLRB’s existing REST API so investigators can search hail history by address, filter by date and compare radar estimates with ground reports. For the Hail & Wind History Report, I helped define the search distances and hail size thresholds. The report separates what radar estimated at the property from what people observed nearby.
 
 ### Checking forecasts against observations
 
@@ -38,7 +38,7 @@ Esri recognized PLRB in 2025 for its use of GIS. I contributed to the team’s c
 
 ## Corteva Agriscience · Field Sensing Research Associate (Contract) · Jun 2024 – Jan 2025
 
-I worked with engineers and agronomists to standardize sensor setups and compare crop measurements with drone imagery and LiDAR.
+I worked with engineers and agronomists to collect reliable measurements in the field. I calibrated sensors, troubleshot equipment and combined field readings with drone imagery and LiDAR to study crop stress.
 
 ### Measuring crop conditions with SmartStick
 
@@ -46,7 +46,7 @@ I worked with engineers and agronomists to develop SmartStick, a wheeled platfor
 
 ### From a field walk to a plot map in five minutes
 
-I built a Python and ArcPy pipeline that filters GPS errors and sensor outliers, then matches each reading to its plot, treatment and genotype. I excluded a two-foot strip inside each plot boundary to reduce the chance of mixing neighboring treatments. I built the first working version in about a week, trained colleagues to run it and refined it based on their feedback. The team continued using it after my contract ended.
+I built a Python and ArcPy pipeline that filters GPS errors and sensor outliers, then matches each reading to its plot, treatment and genotype. I excluded a two-foot strip inside each plot boundary to reduce the chance of mixing neighboring treatments. I built the first working version in about a week, trained colleagues to run it and refined it based on their feedback. The team continued using it after my contract ended. I used ArcGIS Pro to align field readings with drone imagery and LiDAR measurements of canopy structure. I compared plots across treatments and stages of corn growth to explore signs of crop stress.
 
 ### Automating soil-gas sampling across 16 chambers
 
@@ -58,19 +58,19 @@ How much do instruments disagree when they measure the same weather? I co-design
 
 ### Keeping track of 200+ infrared radiometers
 
-I helped build, maintain and ship more than 200 infrared radiometers for canopy temperature research across the Midwest, California, Texas and South America. I built dashboards and alerts so the team could spot instruments that needed attention. Each unit’s serial number connected its location and data status with its calibration, shipping and repair history.
+I helped build, maintain and ship more than 200 infrared radiometers for canopy temperature research across the Midwest, California, Texas and South America. I built dashboards and alerts to track incoming readings, battery levels, solar charging and calibration. When an instrument stopped reporting, I coordinated a swap with the field lead and helped repair and return the unit.
 
 ## Iowa State University · Graduate Research Assistant · May 2022 – May 2024
 
-I ran weather simulations on a Linux computing cluster and checked the results against NOAA rain gauges.
+I studied how land cover affects moisture transport and rainfall in the Midwest.
 
-I ran paired simulations of the 1993 and 2008 Midwest floods to see how changing the vegetation in the model would affect rainfall. Across the two cases, the model produced 13–15% less regional rainfall with 1850 vegetation than with present-day vegetation. The baseline runs underestimated rainfall in both floods.
+I mapped historical vegetation onto weather model grids and ran paired WRF simulations of the 1993 and 2008 Midwest floods. I used Python to analyze moisture transport and compare rainfall with NOAA rain gauge data. In these two cases, the model produced 13–15% less regional rainfall with 1850 vegetation than with present-day vegetation. A weaker low-level jet carried less moisture into the Midwest. The baseline runs underestimated rainfall in both floods.
 
 ## Iowa State University · Undergraduate Research Assistant · May – Aug 2021
 
-I analyzed atmospheric LiDAR data with Dr. Ian Williams to study turbulence in the lower atmosphere.
+I worked with Dr. Ian Williams on boundary-layer meteorology at Iowa State.
 
-I used atmospheric LiDAR to study how rising and sinking air helps form parallel bands of clouds known as cloud streets. I selected cases and plotted vertical air motion so the next graduate researcher could continue the analysis.
+I studied vertical mixing in the lower atmosphere on days when clouds formed parallel bands known as cloud streets. For each case, I retrieved LiDAR observations from the same site and day. I plotted rising and sinking air from raw LiDAR measurements and compared those patterns with cloud street observations to guide follow-up research.
 
 ## Independent projects
 

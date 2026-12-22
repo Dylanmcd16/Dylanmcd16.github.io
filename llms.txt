@@ -10,9 +10,9 @@ I’m an applied scientist with an M.S. in Meteorology and more than four years 
 
 ## Selected work
 
-- [Weather data for insurance claims](https://dylanmcd16.github.io/work/plrb-weather-systems/) My reporting automation saves about two hours a day. Three ArcGIS apps help claims teams investigate weather by location.
-- [Crop sensing and field automation](https://dylanmcd16.github.io/work/corteva-field-sensing/) I built a Python pipeline that cut processing time per field walk from about an hour to five minutes.
-- [How land cover affects Midwest rainfall](https://dylanmcd16.github.io/work/land-use-convective-weather/) I tested how historical vegetation changed moisture transport and rainfall in simulations of two major Midwest floods.
+- [Weather Data Engineering & Geospatial Analytics](https://dylanmcd16.github.io/work/plrb-weather-systems/) I investigate weather at individual properties, maintain the data behind three ArcGIS apps and automate daily storm reporting with Python and ArcPy.
+- [Agricultural Sensing & Research Automation](https://dylanmcd16.github.io/work/corteva-field-sensing/) I calibrated field sensors, monitored more than 200 infrared radiometers and built software to turn GPS-tagged crop measurements into plot summaries.
+- [Atmospheric Modeling & Land–Atmosphere Interactions](https://dylanmcd16.github.io/work/land-use-convective-weather/) I ran WRF simulations of the 1993 and 2008 Midwest floods and compared them with rain gauge data to study how vegetation influences rainfall.
 - [Doppler Atlas — 3D Weather Visualization](https://dylanmcd16.github.io/work/doppler-atlas/) I published a Meta Quest app that lets you rotate a storm in 3D, inspect radar values and draw a vertical slice through the storm.
 - [AI Weather Intelligence Platform](https://dylanmcd16.github.io/#weather-ai) I built a web app that answers weather questions with maps and reports linked to source data.
 
